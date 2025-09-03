@@ -1,0 +1,29 @@
+.navbar{
+    /* border: 1px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.nav-links li{
+    cursor: pointer;
+}
+
+.nav-links li:hover{
+    transition: all .3s linear;
+    color: brown;
+}
+
+.img{
+    height: 50px;
+    width: 50px;
+}

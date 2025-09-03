@@ -1,0 +1,35 @@
+
+
+.btn{
+    background-color: #000;
+    border: none;
+    padding: .5rem 1rem;
+    border-radius: .3rem;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    font-size: .95rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    min-width: 220px;
+    cursor: pointer;
+}
+
+.btn-outline{
+    border: 1px solid black;
+    padding: .5rem 1rem;
+    border-radius: .3rem;
+    color: black;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    font-size: .95rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    width: 100%;
+    cursor: pointer;
+}
